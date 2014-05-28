@@ -6,7 +6,7 @@ nodemon [options] [script.js] [args]
 
 # Options
 
-|short arg|long arg|description|
+|short|long|description|
 |---|---|---|
 |-e|--ext |extensions to look for, ie. js,jade,hbs.|
 |-x|--exec app |execute script with "app", ie. -x "python -v".|
