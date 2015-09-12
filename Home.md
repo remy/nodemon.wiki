@@ -16,7 +16,6 @@ nodemon [options] [script.js] [args]
 |-V|--verbose |show detail on what is causing restarts.|
 |-I|--no-stdin |don't try to read from stdin.|
 |-d|--delay n |throttle restart for "n" seconds.|
-|-L|--legacy-watch |Forces node to use the most compatible version for watching file changes.|
 ||--exitcrash |exit on crash, allows use of nodemon with daemon tools like forever.js.|
 |-v|--version |current nodemon version.|
 |-h|--help |this help.|
@@ -37,7 +36,7 @@ $ nodemon -w ../foo server.js apparg1 apparg2
 $ PORT=8000 nodemon --debug-brk server.js
 $ nodemon --exec python app.py
 $ nodemon --exec "make build" -e "styl hbs"
-$ nodemon app.js -- -L
+$ nodemon app.js -- -V
 ```
 
 For more details see [http://github.com/remy/nodemon/](http://github.com/remy/nodemon/)
