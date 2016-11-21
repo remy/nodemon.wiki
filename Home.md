@@ -15,7 +15,7 @@ nodemon [options] [script.js] [args]
 |-q|--quiet |minimise nodemon messages to start/stop only.|
 |-V|--verbose |show detail on what is causing restarts.|
 |-I|--no-stdin |don't try to read from stdin.|
-|-d|--delay n |throttle restart for "n" miliseconds.|
+|-d|--delay n |throttle restart for "n" milliseconds.|
 ||--exitcrash |exit on crash, allows use of nodemon with daemon tools like forever.js.|
 |-v|--version |current nodemon version.|
 |-h|--help |this help.|
