@@ -10,10 +10,10 @@ nodemon will emit events based on the child process.
 
 ## States
 
-- start - child process has started
+- start - child process has started (always runs)
 - crash - child process has crashed (nodemon will not emit exit)
 - exit - child process has cleanly exited (ie. no crash)
-- restart([ array of files triggering the restart ]) - child process has restarted
+- restart([ array of files triggering the restart ]) - child process has restarted due to change or manual trigger
 - config:update - nodemon's config has changed
 
 ## Messages
